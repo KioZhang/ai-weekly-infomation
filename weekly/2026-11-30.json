@@ -1,0 +1,502 @@
+{
+  "schema_version": 1,
+  "issue_id": "2026-11-30",
+  "title": "AI 前沿与智能硬件周报｜2026-11-23 至 2026-11-29",
+  "timezone": "Asia/Shanghai",
+  "period_start": "2026-11-23",
+  "period_end": "2026-11-29",
+  "sections": [
+    {
+      "id": "ai-frontier",
+      "title": "AI 前沿",
+      "items": [
+        {
+          "title": "模型发布动态",
+          "summary": "",
+          "sources": [],
+          "subitems": [
+            {
+              "title": "11/23 · 智谱 GLM-5.4 上线 Coding Plan",
+              "summary": "ZCode 随版本更新预置这款支持视觉输入的模型。官方文档标注 100 万 token 上下文；通用 Model API 要等安全评估完成。",
+              "sources": [
+                {
+                  "label": "ZCode 更新日志",
+                  "url": "https://zcode.z.ai/en/changelog"
+                },
+                {
+                  "label": "模型文档",
+                  "url": "https://docs.z.ai/guides/llm/glm-5.4"
+                }
+              ]
+            },
+            {
+              "title": "11/23 · 中国电信开放 Xing4.1-Preview 权重",
+              "summary": "面向编码与长流程任务的 MoE 模型，285B 总参数、17B 激活，原生上下文 100 万 token。官方称使用昇腾 910C 与 MindSpore 训练，权重采用 Apache-2.0。",
+              "sources": [
+                {
+                  "label": "发布记录",
+                  "url": "https://github.com/XingChen-AGI/Xing4.1-Preview#latest-updates"
+                },
+                {
+                  "label": "模型卡",
+                  "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview"
+                }
+              ]
+            },
+            {
+              "title": "11/24 · 腾讯开放 Hy-MT3 翻译模型权重",
+              "summary": "提供 1.8B、7B、30B-A3B 三个版本，团队报告语言覆盖由 38 扩到 102，7B 权重采用 Apache-2.0。11/25 腾讯云公告旧版 Hy-MT2 模型标识继续可用，后端升级至 Hy-MT3。",
+              "sources": [
+                {
+                  "label": "模型集合",
+                  "url": "https://huggingface.co/collections/tencent/hy-mt3"
+                },
+                {
+                  "label": "7B 模型卡",
+                  "url": "https://huggingface.co/tencent/Hy-MT3-7B"
+                },
+                {
+                  "label": "技术报告",
+                  "url": "https://arxiv.org/abs/2611.27673"
+                },
+                {
+                  "label": "腾讯云更新日志",
+                  "url": "https://cloud.tencent.com/document/product/1823/130675"
+                }
+              ]
+            },
+            {
+              "title": "11/24 · 腾讯 OmniEVIE 发布多模态检索论文",
+              "summary": "论文介绍 4.5B 多向量嵌入模型，可跨文本、图像、文档页面与视频检索，并定位到页面区域或视频时间段。代码和权重已按 Apache-2.0 提供。",
+              "sources": [
+                {
+                  "label": "论文",
+                  "url": "https://arxiv.org/abs/2611.32203"
+                },
+                {
+                  "label": "模型卡",
+                  "url": "https://huggingface.co/tencent/OmniEVIE-4B"
+                }
+              ]
+            },
+            {
+              "title": "11/24–25 · 商汤开放 SenseNova U1.6 与 RoboRSI 完整版",
+              "summary": "U1.6-8B-MoT 支持生成后检查和修正信息图，已接入 ComfyUI；RoboRSI-27B 完整版可在动作轨迹生成与代码控制之间切换。两款权重均采用 Apache-2.0；U1.6 Lite 是另一个 API 版本。",
+              "sources": [
+                {
+                  "label": "U1.6 公告",
+                  "url": "https://sensetime.com/cn/news/sensenova-u1-6-open-source-20261124-1152"
+                },
+                {
+                  "label": "U1.6 模型卡",
+                  "url": "https://huggingface.co/sensenova/SenseNova-U1.6-8B-MoT"
+                },
+                {
+                  "label": "RoboRSI 公告",
+                  "url": "https://www.sensetime.com/en/news/sensenova-roborsi-27b-full-release-20261126-1138"
+                },
+                {
+                  "label": "RoboRSI 模型卡",
+                  "url": "https://huggingface.co/sensenova/SenseNova-RoboRSI-27B"
+                }
+              ]
+            },
+            {
+              "title": "11/25 · JetBrains 发布 Mellum2.1 Instruct",
+              "summary": "区别于 10 月的 Thinking 版，新版面向直接给出编码回答，12B 总参数、2.5B 激活。提供 Apache-2.0 权重、GGUF 文件和多 token 预测头。",
+              "sources": [
+                {
+                  "label": "JetBrains 公告",
+                  "url": "https://blog.jetbrains.com/ai/2026/11/mellum2-1-instruct-is-out-bringing-faster-answers-for-coding-agents/"
+                },
+                {
+                  "label": "模型卡",
+                  "url": "https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Instruct"
+                }
+              ]
+            },
+            {
+              "title": "11/25 · AWS 开放 Transcribe Turbo 公测",
+              "summary": "俄亥俄区域提供流式和批量语音转写预览。流式支持六种语言，语义回合结束检测和逐轮识别提示首发仅支持英语；中文在批量预览范围内。",
+              "sources": [
+                {
+                  "label": "AWS 公告",
+                  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/transcribe-turbo-preview/"
+                }
+              ]
+            },
+            {
+              "title": "11/26 · inclusionAI 开放 Ming-Image-0.2-Design 权重",
+              "summary": "这款 6B 文生图模型面向设计稿生成，权重以 MIT 许可公开；它与另一个负责图层拆分的 Design-Layer 检查点不同。",
+              "sources": [
+                {
+                  "label": "官方模型卡",
+                  "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design"
+                },
+                {
+                  "label": "项目发布帖",
+                  "url": "https://x.com/AntLingAGI/status/2125916926048358827"
+                }
+              ]
+            },
+            {
+              "title": "11/27 · Robbyant 公布 LingBot 空间模型开放进展",
+              "summary": "用于空间记忆、定位和路径预测的 LingBot-Navi 权重采用 Apache-2.0，配套数据集另用非商业许可。LingBot-Map 2.0 已提供 Base Streaming 权重，采用 CC BY-NC 4.0，不是混合重建版本。",
+              "sources": [
+                {
+                  "label": "官方公告",
+                  "url": "https://via.tt.se/pressmeddelande/4660319/robbyant-open-sources-lingbot-map-20-and-lingbot-navi-enabling-long-term-spatial-memory-and-autonomous-navigation-for-robots?publisherId=259167"
+                },
+                {
+                  "label": "Navi 模型卡",
+                  "url": "https://huggingface.co/robbyant/lingbot-navi"
+                },
+                {
+                  "label": "Navi 数据集",
+                  "url": "https://huggingface.co/datasets/robbyant/LingBot-Navi"
+                },
+                {
+                  "label": "Map 模型卡",
+                  "url": "https://huggingface.co/robbyant/lingbot-map-v2-base-streaming"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Cloudflare 推出 Search for Agents 测试版",
+          "summary": "11/25 开放。站点方启用后，Cloudflare 会建立索引，并在站点自身域名提供搜索端点，返回检索到的 Markdown 内容而非生成答案。所有计划可启用，受 AI Search 用量规则约束。",
+          "sources": [
+            {
+              "label": "Cloudflare 更新日志",
+              "url": "https://developers.cloudflare.com/changelog/post/2026-11-25-search-for-agents/"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "腾讯发布 DFly2 推测解码草稿权重",
+          "summary": "11/26 公开 Hy4 flash、DeepSeek-V4.1-Flash 和 GLM-5.3-Flash 对应的草稿权重、训练代码和报告。草稿模型复用对应目标模型的稀疏 KV 缓存和选中的位置索引，用于加速长上下文生成。",
+          "sources": [
+            {
+              "label": "AngelSpec 发布记录",
+              "url": "https://github.com/Tencent/AngelSpec#news"
+            },
+            {
+              "label": "技术报告",
+              "url": "https://arxiv.org/abs/2611.34776"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "Codex CLI 0.172.0 改进子代理会话浏览",
+          "summary": "11/24 发布。终端可从搜索结果或会话记录跳转到保存的会话和嵌套子代理；中断父任务后，已排队的子代理回复会保留到下一轮。",
+          "sources": [
+            {
+              "label": "发行记录",
+              "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0"
+            }
+          ],
+          "subitems": []
+        }
+      ]
+    },
+    {
+      "id": "smart-hardware",
+      "title": "智能硬件",
+      "items": [
+        {
+          "title": "小鹏展示 IRON 人形机器人和图灵物理 AI 架构",
+          "summary": "11/25 公开展示 IRON 和面向汽车、机器人的 VLA 3.0 架构。小鹏计划 2027 年一季度在门店开展店员岗位训练，目标二季度公开发布。11/24 公布的 WorldGPT 是面向多种设备的云端教师模型，目前有演示，未公布公共 API 或权重。",
+          "sources": [
+            {
+              "label": "小鹏 AI Day 公告",
+              "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174"
+            },
+            {
+              "label": "WorldGPT 公告",
+              "url": "https://www.xpeng.com/pressroom/news/01a20bcf44b3a1e838d68a02a2110153"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "Nuro、Lucid 和 Uber 开始无车内安全员道路测试",
+          "summary": "11/24 宣布在旧金山湾区公共道路撤下测试车的车内安全员，车辆为搭载 Nuro Driver 的 Lucid Gravity。当前是道路测试，合作方将 2027 年一季度列为商业服务目标。",
+          "sources": [
+            {
+              "label": "Nuro 公告",
+              "url": "https://www.nuro.ai/blog/nuro-lucid-uber-begin-driverless-testing-on-public-roads"
+            },
+            {
+              "label": "Lucid 财报材料",
+              "url": "https://ir.lucidmotors.com/static-files/d4522e33-8a5a-4bee-a4ad-08150a18d04c"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "Banana Pi 与紫光展锐推出 BPI-M2C",
+          "summary": "11/24 宣布合作推出搭载 UIS7885 的开发板，集成 5G 和标称 8 TOPS 的 NPU，配置 4 GB 内存和 128 GB 存储。",
+          "sources": [
+            {
+              "label": "Banana Pi 公告",
+              "url": "https://www.banana-pi.com/en/community-news/605.html"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "FoxJack X1 机器人开发套件开启渠道预售",
+          "summary": "11/24 京东工业与英特尔峰会上公布首发预售，计划 12/12 正式上线；套件已于 9 月亮相。它基于 Panther Lake，由同一颗 SoC 承担推理与运动控制，核心板与载板分离。",
+          "sources": [
+            {
+              "label": "硬蛋创新",
+              "url": "https://ingdangroup.com/news/detail/779"
+            },
+            {
+              "label": "证券之星",
+              "url": "https://4g.stockstar.com/detail/IG2026112700017257"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "联想来酷行者 ONE 外骨骼开售",
+          "summary": "11/28 在中国开售，首发价 6,999 元。穿戴设备采用约 1.8 kg 的镁合金机身和双髋独立驱动，面向日常步行和户外助力。",
+          "sources": [
+            {
+              "label": "IT之家",
+              "url": "https://www.ithome.com/1/034/015.htm"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "AI 眼镜进入招募与验证阶段",
+          "summary": "",
+          "sources": [],
+          "subitems": [
+            {
+              "title": "11/24 · Seeed 开放 reGoggles 早期合作申请",
+              "summary": "面向工业客户与合作方招募，设备采集同步的第一视角音视频，供本地或远程 AI 处理。早期测试设备预计 2027 年初推出，尚不是量产上市。",
+              "sources": [
+                {
+                  "label": "Seeed 公告",
+                  "url": "https://www.seeedstudio.com/blog/2026/11/24/into-industrial-ai-with-regoggles-building-the-right-frontline-interface-to-ai/"
+                },
+                {
+                  "label": "硬件介绍",
+                  "url": "https://www.seeedstudio.com/blog/2026/11/06/introducing-regoggles-building-open-smart-goggles-together/"
+                }
+              ]
+            },
+            {
+              "title": "11/24 · Elliptic Labs 签署智能眼镜概念验证协议",
+              "summary": "与未披露客户验证利用现有扬声器、麦克风等传感器检测佩戴与触控手势，预计 2027 年 1 月完成验证，未宣布量产承诺。",
+              "sources": [
+                {
+                  "label": "公司公告",
+                  "url": "https://ellipticlabs.com/mfn_news/elliptic-labs-signs-proof-of-concept-agreement-for-smart-glasses/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ambarella 公布两项端侧 AI 合作",
+          "summary": "",
+          "sources": [],
+          "subitems": [
+            {
+              "title": "11/24 · Sigma Connectivity 合作",
+              "summary": "由 Ambarella 提供芯片和 Cooper 工具，Sigma 负责产品工程、验证及制造准备，面向机器人等端侧应用。",
+              "sources": [
+                {
+                  "label": "Sigma 公告",
+                  "url": "https://www.sigmaconnectivity.com/insights/ambarella-sigma-connectivity-edge-ai-collaboration"
+                }
+              ]
+            },
+            {
+              "title": "11/25 · Liquid AI 合作",
+              "summary": "联合优化 LFM3 在 CVflow 芯片上的运行，部分 Liquid 模型已进入 Cooper Model Garden；扩展支持和 CES 2027 演示仍是计划。",
+              "sources": [
+                {
+                  "label": "Ambarella 公告",
+                  "url": "https://investor.ambarella.com/news-releases/news-release-details/ambarella-and-liquid-ai-partner-accelerate-device-native-agentic"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "smart-home",
+      "title": "智能家居",
+      "items": [
+        {
+          "title": "开源鸿蒙统一互联 3.0 新增跨厂商局域网控制",
+          "summary": "11/28 在开源鸿蒙技术大会发布。版本扩展中枢、协议网关、直连与非直连终端之间的互联，并允许协议网关代理接入蓝牙与星闪子设备。发布的是互联技术能力，不代表已有零售设备普遍兼容。",
+          "sources": [
+            {
+              "label": "大会发布报道",
+              "url": "https://www.ithome.com/1/033/953.htm"
+            },
+            {
+              "label": "OneConnect 项目",
+              "url": "https://gitcode.com/ohos-oneconnect"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "华为鸿蒙智家发布都灵开关，预告语音找灯",
+          "summary": "11/24 发布可自定义亮度、字号和壁纸的都灵开关，官方预计四季度上市。升级后的语音交互可编辑部分家居场景，也可让灯闪烁以定位；华为将语音交互升级列为预计 2027 年一季度上线。",
+          "sources": [
+            {
+              "label": "华为发布说明",
+              "url": "https://jdc.huawei.com/jdc/refactor/viewthread?tid=1193045"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "TP-Link Tapo C825 带屏摄像头在美国开售",
+          "summary": "11/25 上市，单台建议零售价 149.99 美元。配备 2K 云台摄像头和 4 英寸触屏，可通过 Tapo App 或配对的 C825 视频通话；摄像头串流另支持 RTSP 和 ONVIF。",
+          "sources": [
+            {
+              "label": "上市公告",
+              "url": "https://www.tp-link.com/us/press/news/22629/"
+            },
+            {
+              "label": "美国官方商店",
+              "url": "https://us.store.tapo.com/collections/new-releases/products/tapo-c825"
+            },
+            {
+              "label": "规格",
+              "url": "https://www.tp-link.com/us/home-networking/cloud-camera/tapo-c825/"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "开源智能家居软件更新",
+          "summary": "",
+          "sources": [],
+          "subitems": [
+            {
+              "title": "11/26 · Home Assistant 2026.12 进入测试",
+              "summary": "新版窗帘、卷帘等设备的控制面板可直接拖动示意图设定位置，并区分设备上报位置和目标位置；该版本尚未正式发布。",
+              "sources": [
+                {
+                  "label": "官方测试版说明",
+                  "url": "https://rc.home-assistant.io/blog/2026/11/25/release-202612/"
+                },
+                {
+                  "label": "Core 测试版",
+                  "url": "https://github.com/home-assistant/core/releases/tag/2026.12.0b0"
+                }
+              ]
+            },
+            {
+              "title": "本周 · Music Assistant 2.10.14 稳定版",
+              "summary": "可将个人上传至 YouTube Music 的曲目同步进曲库，修复 Apple Music 播放启动延迟，以及从 Spotify App 之外启动 Spotify Connect 时可能无声的问题。",
+              "sources": [
+                {
+                  "label": "发行记录",
+                  "url": "https://github.com/music-assistant/server/releases/tag/2.10.14"
+                }
+              ]
+            },
+            {
+              "title": "11/27 · zigbee-herdsman-converters 26.138.0",
+              "summary": "转换器库新增 Aqara FP400 检测区域的读取和配置，并修复 W100 的设定温度与模式控制。这是转换器库更新，并非 Zigbee2MQTT 应用或设备固件发布。",
+              "sources": [
+                {
+                  "label": "发行记录",
+                  "url": "https://github.com/Koenkk/zigbee-herdsman-converters/releases/tag/v26.138.0"
+                }
+              ]
+            },
+            {
+              "title": "11/26 · Meross Local Suite 增加 Home Assistant Container 支持",
+              "summary": "社区套件通过 Android 配对工具、本地消息代理和自定义集成，把初始配对也放到局域网内。v4.0.4 加入 Container 支持；作者初期实测的是 MRS100 卷帘开关。",
+              "sources": [
+                {
+                  "label": "维护者公告",
+                  "url": "https://community.home-assistant.io/t/new-integration-meross-local-suite-100-local-from-pairing-to-control-no-meross-account-or-cloud/1036182"
+                },
+                {
+                  "label": "发行记录",
+                  "url": "https://github.com/mazkagaz/meross-local-cloud/releases/tag/v4.0.4"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-open-source",
+      "title": "AI 开源热点项目",
+      "items": [
+        {
+          "title": "llm.asm（MIT）",
+          "summary": "用 x86-64 汇编实现 Qwen3-0.6B 推理，并提供裸机启动演示和小型训练器。最迟 11/26 已公开；TrueStars 记录其 11/27 新增 643 星。",
+          "sources": [
+            {
+              "label": "项目主页",
+              "url": "https://github.com/alesha-pro/llm.asm"
+            },
+            {
+              "label": "公开与星标记录",
+              "url": "https://truestars.dev/r/alesha-pro/llm.asm/"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "OpenGame（Apache-2.0）",
+          "summary": "将 Codex、Claude Code 等编码助手接入网页游戏工作区，提供可玩的模板。最迟 11/27 北京时间已公开；SteadyVane 的 11/26 至 11/27 UTC 日末快照从 815 升至 2,225 星。",
+          "sources": [
+            {
+              "label": "项目主页",
+              "url": "https://github.com/nexu-io/opengame"
+            },
+            {
+              "label": "公开观察记录",
+              "url": "https://earlysignal.news/s/nexu-io-opengame"
+            },
+            {
+              "label": "星标快照",
+              "url": "https://steadyvane.com/t/github/1471624301-34bd07/"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "Papercraft（MIT）",
+          "summary": "用于生成纸艺立体书风格的交互场景、页面和动画的 Agent 技能，作者于 11/21 公开介绍。Trendar 的 11/23 至 11/27 UTC 日度记录由 400 升至 924 星。",
+          "sources": [
+            {
+              "label": "项目主页",
+              "url": "https://github.com/xikhar/papercraft"
+            },
+            {
+              "label": "发布记录",
+              "url": "https://skillsmp.com/creators/xikhar/papercraft/skills-papercraft"
+            },
+            {
+              "label": "星标快照",
+              "url": "https://trendar.org/repo/xikhar/papercraft"
+            }
+          ],
+          "subitems": []
+        }
+      ]
+    }
+  ]
+}
