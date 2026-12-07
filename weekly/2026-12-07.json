@@ -1,0 +1,505 @@
+{
+  "schema_version": 1,
+  "issue_id": "2026-12-07",
+  "title": "AI 前沿与智能硬件周报｜2026-11-30 至 2026-12-06",
+  "timezone": "Asia/Shanghai",
+  "period_start": "2026-11-30",
+  "period_end": "2026-12-06",
+  "sections": [
+    {
+      "id": "ai-frontier",
+      "title": "AI 前沿",
+      "items": [
+        {
+          "title": "模型发布动态",
+          "summary": "",
+          "sources": [],
+          "subitems": [
+            {
+              "title": "12/01 · 阶跃星辰 Step 5 正式版",
+              "summary": "正式版 API 支持文本、图像和视频输入，上下文达 100 万 token。公开权重页列出的是 Preview，不能视为正式版权重。",
+              "sources": [
+                {
+                  "label": "Step 5 API 文档",
+                  "url": "https://platform.stepfun.ai/docs/en/guides/models/step-5"
+                },
+                {
+                  "label": "Preview 权重",
+                  "url": "https://huggingface.co/stepfun-ai/Step-5-Preview"
+                }
+              ]
+            },
+            {
+              "title": "12/01–02 · Amazon Ergo 1.0",
+              "summary": "Amazon 推出开放权重的 Ergo，模型总参数 1.1 万亿、每 token 激活 550 亿。Bedrock 标价为每百万 token 输入 1 美元、输出 3 美元。",
+              "sources": [
+                {
+                  "label": "AWS 模型卡与价格",
+                  "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html"
+                }
+              ]
+            },
+            {
+              "title": "12/02 · Google Gemini 4 Live 与 Live Translate",
+              "summary": "Google 开始推出新一代实时音频模型，Live Translate 覆盖 70 多种语言。Google 自测 Gemini 4 Live 的首段音频响应延迟为 0.39 秒。",
+              "sources": [
+                {
+                  "label": "Google 发布公告",
+                  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+                }
+              ]
+            },
+            {
+              "title": "12/02 · 小米 Robotics U1",
+              "summary": "小米发布 34B 模型，生成或编辑同步的机器人头部和腕部相机画面，用于构造机器人训练样本。代码与发布的模型权重标注 Apache-2.0。",
+              "sources": [
+                {
+                  "label": "小米技术公告",
+                  "url": "https://robotics.xiaomi.com/xiaomi-robotics-u1.html"
+                },
+                {
+                  "label": "代码与技术报告",
+                  "url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-U1"
+                },
+                {
+                  "label": "模型权重",
+                  "url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-U1"
+                }
+              ]
+            },
+            {
+              "title": "12/02–03 · Ai2 MolmoWeb 2 与 Molmo 3",
+              "summary": "MolmoWeb 2 根据网页截图操作浏览器，公开 4B、9B、27B 权重。另一个模型 Molmo 3 面向空间视觉，提供 Apache-2.0 的 4B、8B 权重与 vLLM 插件；此次不把训练代码与数据计入已开放范围。",
+              "sources": [
+                {
+                  "label": "MolmoWeb 2 公告",
+                  "url": "https://allenai.org/blog/molmoweb2"
+                },
+                {
+                  "label": "Molmo 3 公告",
+                  "url": "https://allenai.org/blog/molmo3"
+                },
+                {
+                  "label": "Molmo 3 服务插件",
+                  "url": "https://github.com/allenai/molmo3-vllm"
+                }
+              ]
+            },
+            {
+              "title": "12/03 · Black Forest Labs FLUX 3.1 Image",
+              "summary": "图像 API 支持蒙版编辑、最多 10 张参考图、边界框控制，以及最高 16 MP 的输出档。在 1 MP 档，快速和质量模式分别为每张 0.015 和 0.030 美元。",
+              "sources": [
+                {
+                  "label": "官方发布",
+                  "url": "https://bfl.ai/blog/flux-3-1"
+                },
+                {
+                  "label": "API 规格与价格",
+                  "url": "https://docs.bfl.ai/flux_3_1/flux31_image_overview"
+                }
+              ]
+            },
+            {
+              "title": "12/03–04 · MiniMax M4 开放 API",
+              "summary": "M4 上线 MiniMax API、M Plan 和 MiniMax Code，官方披露总参数 2.74 万亿、激活 660 亿、上下文 100 万 token。可用 API 与权重发布是两件事，后者仍待官方评估。",
+              "sources": [
+                {
+                  "label": "MiniMax 公告",
+                  "url": "https://www.minimax.io/blog/m4"
+                },
+                {
+                  "label": "API 模型文档",
+                  "url": "https://platform.minimax.io/docs/guides/text-generation"
+                },
+                {
+                  "label": "技术报告与权重状态",
+                  "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+                }
+              ]
+            },
+            {
+              "title": "12/04 · 阿里开放 Qwen4-35B-A3B 权重",
+              "summary": "模型权重采用 Apache-2.0，支持文本、图像和视频输入，原生上下文为 100 万 token。3B 是语言模型激活参数，官方权重仓库约 114 GB；阿里云 Model Studio 另列有托管 API。",
+              "sources": [
+                {
+                  "label": "官方模型卡",
+                  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+                },
+                {
+                  "label": "权重清单",
+                  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/tree/main"
+                },
+                {
+                  "label": "阿里云托管接口",
+                  "url": "https://help.aliyun.com/en/model-studio/qwen4-35b-a3b"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "编码 Agent 与团队协作工具",
+          "summary": "",
+          "sources": [],
+          "subitems": [
+            {
+              "title": "12/01–04 · Codex Cloud 桌面与 CLI 交互入口",
+              "summary": "OpenAI 展示了在云任务中用浏览器和桌面测试界面。CLI 0.174.0 增加 `codex --cloud` 和 `codex resume --cloud`，可在终端启动或恢复交互式云会话，并集中查看本地和云任务。",
+              "sources": [
+                {
+                  "label": "OpenAI 演示",
+                  "url": "https://www.youtube.com/watch?v=LmvFi7__9fc"
+                },
+                {
+                  "label": "CLI 0.174.0",
+                  "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0"
+                }
+              ]
+            },
+            {
+              "title": "12/01 · AWS 公布 Shared Kiro Crew",
+              "summary": "Crew 为团队提供共享会话、记忆、Skills 和定时任务，支持 Kiro、Codex 和 Claude Code 会话；个人记忆接入 Crew 的功能仍为预览。",
+              "sources": [
+                {
+                  "label": "Kiro 公告",
+                  "url": "https://kiro.dev/blog/crew-for-teams/"
+                }
+              ]
+            },
+            {
+              "title": "12/02 · Hermes Agent 0.23.6 拆分消息适配器",
+              "summary": "飞书/Lark、QQ Bot、钉钉和个人微信移至插件。既有飞书配置会自动安装官方适配器，原配置项保留。",
+              "sources": [
+                {
+                  "label": "稳定版发布说明",
+                  "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "DeepSeek 发布 V4.1 Flash 的昇腾生产推理代码",
+          "summary": "12 月 1 日，DeepInfer 公开更新昇腾运行时、依赖、基准和部署文档。这是生产推理路径的代码发布，不是框架首发或新权重。",
+          "sources": [
+            {
+              "label": "上游提交",
+              "url": "https://github.com/deepseek-ai/DeepInfer/commit/700814822b63fd04b73146b7deb346380cd90351"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "AWS 公布两项 Claude 企业服务",
+          "summary": "AWS 公布通过 AI Factories 提供本地部署的 Claude，同时在 Bedrock 预览 Claude Managed Agents。后者管理会话状态并在客户 AWS 账户里执行工具；已披露的本地部署意向不等于生产上线。",
+          "sources": [
+            {
+              "label": "AWS 公告",
+              "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents"
+            },
+            {
+              "label": "Bedrock 服务说明",
+              "url": "https://aws.amazon.com/bedrock/claude-managed-agents/"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "ARC Prize 2026 公布竞赛结果",
+          "summary": "12 月 4 日，主办方公布 ARC-AGI-2 竞赛结果：Yi-Chia Chen 的 Fields Model 方案以 91.25% 获得第一。该数字是这项竞赛的成绩，不代表通用推理准确率。",
+          "sources": [
+            {
+              "label": "主办方结果与分析",
+              "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis"
+            }
+          ],
+          "subitems": []
+        }
+      ]
+    },
+    {
+      "id": "smart-hardware",
+      "title": "智能硬件",
+      "items": [
+        {
+          "title": "NVIDIA 与 Cerebras 联合部署分离式推理",
+          "summary": "12 月 1 日宣布多年合作，GB300 NVL72 负责预填充、Cerebras CS-3 负责解码、NVIDIA Dynamo 协同调度。双方称已开始在客户数据中心部署，Cerebras Cloud 当时仍以年底上线为目标。",
+          "sources": [
+            {
+              "label": "NVIDIA 公告",
+              "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+            },
+            {
+              "label": "Cerebras 公告",
+              "url": "https://www.cerebras.ai/press-release/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "PICO Space Pro 在中国发布",
+          "summary": "12 月 2 日发布的分体式头显，头戴部分重 264 克，单眼分辨率 3840×3552。256 GB 版中国定价 15,999 元，13,499 元为首发优惠价。DisplayPort 直连 PCVR 标为 beta。",
+          "sources": [
+            {
+              "label": "PICO 产品页",
+              "url": "https://www.picoxr.com/cn/products/pico-space-pro"
+            },
+            {
+              "label": "发布与价格报道",
+              "url": "https://api3.cls.cn/share/article/2550768?app=&os=web&sv=860"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "Meta Muse Charm 开放美国订单",
+          "summary": "12 月 1 日起，这款 9 月已公布的随身语音和笔记设备开始在美国通过 Muse 应用接受订单，官方标价 299 美元，面向年满 18 岁的用户，数量有限。",
+          "sources": [
+            {
+              "label": "Meta 商品页",
+              "url": "https://www.meta.com/muse-charm/"
+            },
+            {
+              "label": "开售日期报道",
+              "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "M5Stack 推出带触屏和以太网的 CoreP4X",
+          "summary": "12 月 4 日发布。采用 ESP32-P4、2.64 英寸 480×480 MIPI DSI 触屏、百兆以太网和双麦克风；Wi-Fi 需要另配 C6 模块。",
+          "sources": [
+            {
+              "label": "厂商发布",
+              "url": "https://shop.m5stack.com/blogs/news/m5stack-corep4x-available-december-4-esp32-p4-dual-mics-6-axis-imu-and-a-touchscreen"
+            },
+            {
+              "label": "硬件规格",
+              "url": "https://docs.m5stack.com/en/core/CoreP4X"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "RK3576 双屏原型星喵获 openvela 赛事一等奖",
+          "summary": "12 月 3 日，Pharos Tech 的星喵 Nyabula 在通明湖论坛获奖。团队公开的双圆屏原型将外设和设备状态放在 openvela 侧，将语音和模型计算放在 Linux 侧。赛事获奖不等于量产上市。",
+          "sources": [
+            {
+              "label": "赛事报道",
+              "url": "https://news.bjd.com.cn/2026/12/03/12053416.shtml"
+            },
+            {
+              "label": "团队原型仓库",
+              "url": "https://github.com/open-vela/contest2026_062_PharosTech"
+            }
+          ],
+          "subitems": []
+        }
+      ]
+    },
+    {
+      "id": "smart-home",
+      "title": "智能家居",
+      "items": [
+        {
+          "title": "Home Assistant 2026.12 正式版发布",
+          "summary": "12 月 2 日发布。Matter 1.5 的车库门、闸门和天窗进入 cover 支持范围；部分命名的多路 Matter 插座会拆成子设备，实体 ID 保留。窗帘控制界面区分请求位置与设备上报位置。",
+          "sources": [
+            {
+              "label": "正式版说明",
+              "url": "https://www.home-assistant.io/blog/2026/12/02/release-202612/"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "Home Assistant 新集成默认走 Marketplace",
+          "summary": "12 月 1 日起，新集成开发者被引导至 Marketplace；Core 新增集成改由维护者筛选和邀请，已有集成仍可提交修复及功能。12 月 3 日 Marketplace 又增加按连接方式筛选。",
+          "sources": [
+            {
+              "label": "贡献政策公告",
+              "url": "https://contributors.home-assistant.io/blog/2026/12/01/new-integrations-go-to-the-marketplace/"
+            },
+            {
+              "label": "连接方式筛选",
+              "url": "https://contributors.home-assistant.io/blog/2026/12/03/marketplace-connectivity/"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "Matter 设备认证动态",
+          "summary": "",
+          "sources": [],
+          "subitems": [
+            {
+              "title": "12/02 · 罗格朗 4 英寸中控屏获桥接认证",
+              "summary": "同一系列的 10 个 Product ID 获 Matter 1.4.2 以太网认证。面板本地管理兼容 Zigbee 子设备，并把受支持功能桥接给 Matter 控制器；认证不代表已售版本都能升级。",
+              "sources": [
+                {
+                  "label": "CSA 认证",
+                  "url": "https://csa-iot.org/csa_product/4-inch-smart-screen/"
+                },
+                {
+                  "label": "罗格朗中国型号目录",
+                  "url": "https://www.legrand.com.cn/plus-iot"
+                }
+              ]
+            },
+            {
+              "title": "12/04 · 涂鸦开关与计量模块获 Matter 1.5 认证",
+              "summary": "同一家族包括四路继电器计量开关和独立计量模块。后者通过 Wi-Fi 上报电压、电流、有功功率和累计电量；四路开关是否支持分路计量未核实。",
+              "sources": [
+                {
+                  "label": "开关认证",
+                  "url": "https://csa-iot.org/csa_product/wi-fi-metering-switch/"
+                },
+                {
+                  "label": "计量模块认证",
+                  "url": "https://csa-iot.org/csa_product/wi-fi-energy-meter-module/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Open Home Foundation 接收 OpenDisplay",
+          "summary": "12 月 3 日，基金会宣布接收该无线电子纸标准，两位创建者继续以志愿者身份负责项目。这是治理权变更，Home Assistant 的集成已支持经 BLE 上传图片。",
+          "sources": [
+            {
+              "label": "基金会公告",
+              "url": "https://www.openhomefoundation.org/blog/a-new-home-for-opendisplay/"
+            },
+            {
+              "label": "Home Assistant 集成",
+              "url": "https://www.home-assistant.io/integrations/opendisplay/"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "Music Assistant 发布 2.11 RC1",
+          "summary": "12 月 4 日的候选版新增 Sendspin 扬声器校准和受支持条件下的播放中播报混音，2.11 稳定版仍计划 12 月 16 日发布。同周的稳定补丁 2.10.15 会在低于 6 GB RAM 或少于 4 核的服务端一次性关闭 Smart Fades。",
+          "sources": [
+            {
+              "label": "2.11 RC1",
+              "url": "https://github.com/music-assistant/server/releases/tag/2.11.0rc1"
+            },
+            {
+              "label": "2.10.15 稳定版",
+              "url": "https://github.com/music-assistant/server/releases/tag/2.10.15"
+            },
+            {
+              "label": "稳定版计划",
+              "url": "https://github.com/music-assistant/home-assistant-addon/blob/main/music_assistant/CHANGELOG.md"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "智能家居网关与无线固件",
+          "summary": "",
+          "sources": [],
+          "subitems": [
+            {
+              "title": "11/30–12/04 · SMLIGHT ZeroStack 发布首个生产版及补丁",
+              "summary": "1.0.0 后跟进 1.0.1，改善 TI 系 SLZB-06 的设备表容量与串口流控，并为 OpenThread RCP 模式增加 Thread 1.4 功能。协调器、路由器和 RCP 为可选模式，Silicon Labs 版仍待发布。",
+              "sources": [
+                {
+                  "label": "厂商版本说明",
+                  "url": "https://zerostack.smlight.tech/getting-started/release-notes/"
+                }
+              ]
+            },
+            {
+              "title": "12/02 · SONOFF Bridge Max Turbo 美国开售",
+              "summary": "贸易媒体报道美国开售，厂商标价 69.90 美元。搭配 Zigbee 路由设备时标称可接入最多 256 个子设备，支持以太网本地配置 Matter 桥接及向 Home Assistant 导出 MQTT。",
+              "sources": [
+                {
+                  "label": "SONOFF 商品与 FAQ",
+                  "url": "https://sonoff.tech/products/sonoff-bridge-max-turbo-smart-home-bridge-bridge-mt"
+                },
+                {
+                  "label": "开售日期报道",
+                  "url": "https://en.soth.pl/news/sonoff-bridge-max-turbo-goes-on-sale-at-6990-the-bridge-max-with-room-for-256-zigbee-devices-and-still-no-thread"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-open-source",
+      "title": "AI 开源热点项目",
+      "items": [
+        {
+          "title": "Forma（GPL-3.0-or-later）",
+          "summary": "12 月 2 日 UTC 已有公开版本。这个无界面的 Rust 3D 建模工具提供 CLI、WASM 和 MCP 接口。GitNova 记录 12 月 3 日 UTC 单日增 4,004 星；项目在 v0.4.2 改用当前许可证。",
+          "sources": [
+            {
+              "label": "项目主页",
+              "url": "https://github.com/wrong-nebula/forma"
+            },
+            {
+              "label": "早期公开版本",
+              "url": "https://github.com/wrong-nebula/forma/releases/tag/v0.4.1"
+            },
+            {
+              "label": "许可证变更",
+              "url": "https://github.com/wrong-nebula/forma/releases/tag/v0.4.2"
+            },
+            {
+              "label": "GitNova 12 月 3 日记录",
+              "url": "https://gitnova.dev/en/r/wrong-nebula/forma"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "Microsoft Research Freehand（MIT）",
+          "summary": "12 月 3 日发布预览版。它给编码模型提供可编辑的上下文、命令工具，以及 token、成本与耗时反馈。GitNova 保存的榜单记录其 12 月 3 日 UTC 单日增 793 星。",
+          "sources": [
+            {
+              "label": "项目主页",
+              "url": "https://github.com/microsoft/FreeHand"
+            },
+            {
+              "label": "预览版",
+              "url": "https://github.com/microsoft/FreeHand/releases/tag/v0.1.1"
+            },
+            {
+              "label": "MIT 许可",
+              "url": "https://github.com/microsoft/FreeHand/blob/v0.1.1/LICENSE"
+            },
+            {
+              "label": "GitNova 存档",
+              "url": "https://gitnova.dev/en/daily/2026-12-04"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "OpenAI mcpfs（Apache-2.0）",
+          "summary": "12 月 2 日北京时间首次公开。这个 Rust 开发演示通过 Linux FUSE 或 virtio-fs 将 MCP 资源和技能呈现为文件，并让工具可作为命令调用。GitNova 记录 12 月 5 日 00:18 至 12:38 UTC 增 444 星。",
+          "sources": [
+            {
+              "label": "项目主页",
+              "url": "https://github.com/openai/mcpfs"
+            },
+            {
+              "label": "首次公开提交",
+              "url": "https://github.com/openai/mcpfs/commit/48b359f59fb58b7d679594d42dadaa205fd2e62c"
+            },
+            {
+              "label": "GitNova 定时存档",
+              "url": "https://gitnova.dev/en/daily/2026-12-05-16"
+            }
+          ],
+          "subitems": []
+        }
+      ]
+    }
+  ]
+}
