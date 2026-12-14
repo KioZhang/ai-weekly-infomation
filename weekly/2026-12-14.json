@@ -1,0 +1,488 @@
+{
+  "schema_version": 1,
+  "issue_id": "2026-12-14",
+  "title": "AI 前沿与智能硬件周报｜2026-12-07 至 2026-12-13",
+  "timezone": "Asia/Shanghai",
+  "period_start": "2026-12-07",
+  "period_end": "2026-12-13",
+  "sections": [
+    {
+      "id": "ai-frontier",
+      "title": "AI 前沿",
+      "items": [
+        {
+          "title": "模型发布动态",
+          "summary": "",
+          "sources": [],
+          "subitems": [
+            {
+              "title": "12/12 · OpenAI 推出 GPT-6.3 Astra",
+              "summary": "面向 ChatGPT、Codex 的 Plus、Pro、Business、Edu 和 Enterprise 用户及 API 开始推出。新增原生音视频理解；Codex 与 Responses API 提供持久推理，API 测试版可设 24 小时任务截止时间。API 每百万 token 输入／缓存输入／输出仍为 8／0.40／40 美元。",
+              "sources": [
+                {
+                  "label": "OpenAI 发布公告",
+                  "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+                },
+                {
+                  "label": "持久推理 API 文档",
+                  "url": "https://developers.openai.com/api/docs/guides/persistent-reasoning"
+                }
+              ]
+            },
+            {
+              "title": "12/08 · Google 推出 Nano Banana 3",
+              "summary": "新图像模型可将场景中的对象拆分成可单独编辑的图层，支持透明背景与多轮改图；API 和 Flow 可输出带可编辑文字的 SVG。开始在 Gemini、AI Studio／Gemini API、Flow 等渠道推出，各渠道功能不完全相同。",
+              "sources": [
+                {
+                  "label": "Google 发布公告",
+                  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+                }
+              ]
+            },
+            {
+              "title": "12/08 · 阿里云上线 HappyWan 视频生成模型",
+              "summary": "百炼上线标准版，可文生视频、参考生视频和延长视频；单次最长 45 秒，组合参考可混合图片、视频和音频，合计最多 70 份。",
+              "sources": [
+                {
+                  "label": "阿里云发布公告",
+                  "url": "https://www.alibabacloud.com/blog/alibabas-new-video-model-can-generate-up-to-50%25-longer-outputs_603855"
+                },
+                {
+                  "label": "百炼 API 文档",
+                  "url": "https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference"
+                }
+              ]
+            },
+            {
+              "title": "12/07 · 生数科技公开 Vidu S3 权重",
+              "summary": "此次提供 Avatar 和 Editing 的 Mini、Pro 权重，用于实时角色互动和视频编辑，未同时开放 Game 权重。社区许可有地域和商业限制，默认不覆盖欧盟、英国、美国和韩国。",
+              "sources": [
+                {
+                  "label": "生数科技产品页",
+                  "url": "https://www.genspi.com/en/vidu-s3/"
+                },
+                {
+                  "label": "技术报告",
+                  "url": "https://arxiv.org/abs/2612.05429"
+                },
+                {
+                  "label": "公开权重",
+                  "url": "https://huggingface.co/GensPI/Vidu-S3"
+                },
+                {
+                  "label": "模型许可",
+                  "url": "https://github.com/shengshu-ai/Vidu-S3/blob/main/LICENSE"
+                }
+              ]
+            },
+            {
+              "title": "12/08 · Meta 上线 Muse Ember 1.1",
+              "summary": "面向编码与 Agent 工作流的新模型上线 Muse Code 和 Meta Model API。常规价为每百万 token 输入 0.07 美元、输出 0.35 美元，不收长提示词附加费。",
+              "sources": [
+                {
+                  "label": "Meta 官方发布",
+                  "url": "https://research.meta.ai/blog/muse-ember-1-1"
+                }
+              ]
+            },
+            {
+              "title": "12/09 · Ideogram 发布 4.6 Dev 权重",
+              "summary": "公开支持最高 4096×4096 的图像生成与编辑权重，下载前需接受模型许可。代码为 Apache-2.0；权重商用有年收入门槛，作为托管服务或 API 提供另需许可。",
+              "sources": [
+                {
+                  "label": "Ideogram 模型与许可说明",
+                  "url": "https://ideogram.ai/models/4.6-dev/"
+                }
+              ]
+            },
+            {
+              "title": "12/10 · Tether 公开 TranscribePsy2 语音识别权重",
+              "summary": "公开两个离线语音识别版本：6.27 亿参数版覆盖 25 种欧洲语言，2.54 亿参数版覆盖其中 8 种。团队以 Apache-2.0 发布权重，标注用途为科研和教育。",
+              "sources": [
+                {
+                  "label": "Tether 官方公告",
+                  "url": "https://tether.io/news/tether-introduces-transcribepsy2-for-offline-speech-recognition-across-25-european-languages/"
+                },
+                {
+                  "label": "团队技术说明与下载",
+                  "url": "https://huggingface.co/blog/qvac/transcribepsy2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "12/10 · Google AI Ultra 试点向第三方编码 Agent 开放",
+          "summary": "符合条件的个人 Ultra 订户可在 Hermes Agent、OpenCode、OpenClaw、Pi 等七款工具里用 Gemini 4，试点到 2027 年 1 月 9 日。额度单独计算；不面向家庭共享成员、Workspace 或 Google AI Pro 用户。",
+          "sources": [
+            {
+              "label": "Google 试点公告与资格",
+              "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "企业 Agent 开放新模型与多人协作",
+          "summary": "",
+          "sources": [],
+          "subitems": [
+            {
+              "title": "12/09–10 · 企业版 Gemini agent 扩大覆盖",
+              "summary": "Google 扩大企业版 Gemini agent 的全球可用范围。管理员可选择启用 Claude Opus 5.5、Sonnet 5.5；OpenAI 模型在公告时仅列为后续预览。",
+              "sources": [
+                {
+                  "label": "Google 企业版公告",
+                  "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+                }
+              ]
+            },
+            {
+              "title": "12/10 · Perplexity Teammates 开放多人协作",
+              "summary": "同事和多个 Agent 可以进入同一个共享 Project，使用同一批文件、并行处理并编辑交付物。网页功能向 Max 开放，企业版由管理员启用。",
+              "sources": [
+                {
+                  "label": "Perplexity 公告",
+                  "url": "https://www.perplexity.ai/en-GB/hub/blog/multiplayer-teammates"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "12/09–10 · Nscale 与 Anyscale 终止收购协议，改为合作",
+          "summary": "双方终止 7 月 30 日公布的收购协议。Anyscale 保持独立，双方仍将把 Anyscale 的 Ray 平台与 Nscale 的 AI 云基础设施结合。",
+          "sources": [
+            {
+              "label": "Nscale 公告",
+              "url": "https://www.nscale.com/press-releases/nscale-and-anyscale-end-acquisition-agreement"
+            },
+            {
+              "label": "Anyscale 公告",
+              "url": "https://www.anyscale.com/blog/building-a-multi-cloud-full-stack-ai-platform"
+            }
+          ],
+          "subitems": []
+        }
+      ]
+    },
+    {
+      "id": "smart-hardware",
+      "title": "智能硬件",
+      "items": [
+        {
+          "title": "12/10 · 小米发布 Xiaomi 18、AI 眼镜 Pro 与 Watch 6",
+          "summary": "",
+          "sources": [],
+          "subitems": [
+            {
+              "title": "Xiaomi 18 标准版",
+              "summary": "中国发布，搭载第六代骁龙 8 至尊版，配备两颗 2 亿像素后置摄像头，定价 5,499 元起。",
+              "sources": [
+                {
+                  "label": "新华网发布会报道",
+                  "url": "https://www3.xinhuanet.com/tech/20261211/6897bed2f518470eb3fb4bcc1e810bda/c.html"
+                },
+                {
+                  "label": "现场硬件与定价报道",
+                  "url": "https://www.ithome.com/1/040/111.htm"
+                }
+              ]
+            },
+            {
+              "title": "小米 AI 眼镜 Pro",
+              "summary": "支持 4K 录制和眼动追踪，可用视线选定物体进行语音问答，建议零售价 2,799 元。",
+              "sources": [
+                {
+                  "label": "小米商城产品页",
+                  "url": "https://www.mi.com/shop/buy/detail?product_id=25988"
+                },
+                {
+                  "label": "发布会现场报道",
+                  "url": "https://www.ithome.com/1/040/115.htm"
+                }
+              ]
+            },
+            {
+              "title": "Xiaomi Watch 6",
+              "summary": "更新手势交互，可通过手表控制兼容的米家设备。蓝牙版 2,499 元，eSIM 版 2,799 元。",
+              "sources": [
+                {
+                  "label": "小米商城产品页",
+                  "url": "https://www.mi.com/shop/buy/detail?product_id=25987"
+                },
+                {
+                  "label": "发布会现场报道",
+                  "url": "https://www.ithome.com/1/040/118.htm"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "无线音频新品",
+          "summary": "",
+          "sources": [],
+          "subitems": [
+            {
+              "title": "12/08 · RØDE 发布 NTH-50 Wireless",
+              "summary": "RØDE 首款无线头戴耳机，支持蓝牙、USB-C 与 3.5 mm 音频连接。美国发布价 249 美元。",
+              "sources": [
+                {
+                  "label": "RØDE 发布公告",
+                  "url": "https://rode.com/en-us/about/news-info/introducing-nth-50-wireless"
+                },
+                {
+                  "label": "RØDE 美国规格与定价",
+                  "url": "https://rode.com/en-us/products/nth-50-wireless"
+                },
+                {
+                  "label": "带时间的首发报道",
+                  "url": "https://www.whathifi.com/headphones/wireless-headphones/rode-aims-to-bring-its-award-winning-wired-pedigree-to-its-first-ever-pair-of-wireless-headphones"
+                }
+              ]
+            },
+            {
+              "title": "12/09 · Nothing 正式公布 Ear (note)",
+              "summary": "耳机可录通话，充电盒有独立录音键，可通过 Essential 转录、生成摘要和待办。美国定价 199 美元，英国 179 英镑；本周仅开放候补名单，购买资格计划于北京时间 12 月 16 日开始开放。",
+              "sources": [
+                {
+                  "label": "Nothing 发布说明",
+                  "url": "https://nothing.community/d/65479/1"
+                },
+                {
+                  "label": "Nothing 产品页",
+                  "url": "https://nothing.tech/products/ear-note"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "12/11 · 雷鸟发布第四代全彩光学系统，展示 iO+",
+          "summary": "萤火光引擎 2.0 采用全彩 MicroLED，雷鸟公布光机体积为 0.15 cm³。搭载新光学系统的雷鸟 iO+ 在现场提前亮相，尚未公布开售时间。",
+          "sources": [
+            {
+              "label": "雷鸟发布会官方账号",
+              "url": "https://www.sina.cn/news/detail/5375034845299368.html"
+            },
+            {
+              "label": "第一财经报道",
+              "url": "https://www.yicai.com/brief/103479405.html"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "12/10 · 大疆农业发布补给站与智能灌溉系统",
+          "summary": "与 T120 农用无人机同场公布。智能补给站面向田间充电和补给，SV 智能灌溉系统可预演轮灌和调节水压，覆盖从空中植保到地面灌溉的不同环节。",
+          "sources": [
+            {
+              "label": "发布会报道",
+              "url": "https://www.ithome.com/1/040/012.htm"
+            },
+            {
+              "label": "昆明信息港报道",
+              "url": "https://www.kunming.cn/news/c/2026-12-10/14092391.shtml"
+            }
+          ],
+          "subitems": []
+        }
+      ]
+    },
+    {
+      "id": "smart-home",
+      "title": "智能家居",
+      "items": [
+        {
+          "title": "12/10 · 小米发布智能音箱与米家家电新品",
+          "summary": "",
+          "sources": [],
+          "subitems": [
+            {
+              "title": "小米智能音箱 2 Pro 正式发布",
+              "summary": "12 月 3 日开放预约后，本周在中国正式发布并开售。配有陪伴屏，支持 AirPlay 2、小米妙播与超级小爱专家模式的语音控家；京东首销券后 599 元。",
+              "sources": [
+                {
+                  "label": "小米发布会新品清单",
+                  "url": "https://www.sina.cn/news/detail/5374676151833770.html"
+                },
+                {
+                  "label": "当日开售与规格",
+                  "url": "https://www.ithome.com/1/040/128.htm"
+                }
+              ]
+            },
+            {
+              "title": "米家护衣洗 Pro 热泵洗烘一体机",
+              "summary": "12 月 2 日预售后，于本周正式发布并开售。采用双风机热泵，12 公斤洗、9 公斤烘，支持米家 App 查看和控制；建议零售价 6,499 元，符合国补条件到手 5,499 元。",
+              "sources": [
+                {
+                  "label": "小米开售公告",
+                  "url": "https://www.sina.cn/news/detail/5374670776043426.html"
+                },
+                {
+                  "label": "发布与预售日期",
+                  "url": "https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkctqzt5032257.shtml"
+                }
+              ]
+            },
+            {
+              "title": "米家全效空气净化器 2 Ultra",
+              "summary": "11 月 20 日开启预售后，于本周发布会亮相并正式开售；采用可升降出风口。",
+              "sources": [
+                {
+                  "label": "小米开售公告",
+                  "url": "https://www.sina.cn/news/detail/5374671676512386.html"
+                },
+                {
+                  "label": "小米商城产品页",
+                  "url": "https://www.mi.com/shop/buy/detail?product_id=25973"
+                },
+                {
+                  "label": "新华网发布会报道",
+                  "url": "https://www3.xinhuanet.com/tech/20261211/6897bed2f518470eb3fb4bcc1e810bda/c.html"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "12/11 · Home Assistant、Music Assistant、ESPHome 修复 orjson 高危漏洞",
+          "summary": "修复版为 Home Assistant Core／Supervisor 2026.12.2、Music Assistant Server 2.10.16、ESPHome 主机端 2026.11.3（桌面版 1.4.0）；ESPHome 设备固件不受影响。Nabu Casa 暂停了 Home Assistant 2026.12.1 及更早版本的 Link 远程访问，升级修复版后恢复；本地运行不受此次停用影响。",
+          "sources": [
+            {
+              "label": "Home Assistant 安全公告",
+              "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/"
+            },
+            {
+              "label": "Nabu Casa 远程访问通知",
+              "url": "https://www.nabucasa.com/news/2026-12-10-remote-access-security-update/"
+            },
+            {
+              "label": "Music Assistant 修复版本",
+              "url": "https://github.com/music-assistant/server/releases/tag/2.10.16"
+            },
+            {
+              "label": "ESPHome 安全公告",
+              "url": "https://esphome.io/blog/2026/12/11/critical-security-update-in-esphome-2026-11-3/"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "12/10–11 · Apple HomeView 新增第三方语音对话应用入口",
+          "summary": "HomeView 27.3 连接运行 iOS 27.3 或更新版本的 iPhone 后，可显示兼容的语音对话应用，包括 ChatGPT、Claude 和 Gemini。这是应用入口，并非第三方应用接管 Siri 或 Apple Home 配件控制。",
+          "sources": [
+            {
+              "label": "Apple 发布记录",
+              "url": "https://developer.apple.com/news/releases/release-20261210a/"
+            },
+            {
+              "label": "Apple 功能说明",
+              "url": "https://support.apple.com/en-is/127196"
+            },
+            {
+              "label": "实际应用与版本说明",
+              "url": "https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "12/10 · WAGO 六款 Matter 模块纳入 Works with Home Assistant",
+          "summary": "包括 6 A 继电器、16 A 继电器和百叶帘控制器，各有 Wi-Fi 与 Thread 版，认证面向欧洲版型号。设备支持本地控制，Home Assistant 加入这些模块的配置项。",
+          "sources": [
+            {
+              "label": "Home Assistant 认证公告",
+              "url": "https://www.home-assistant.io/blog/2026/12/10/wago-joins-works-with-home-assistant/"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "12/10 · 宜家公布 LILJEBAGGE 恒温阀扩大上市",
+          "summary": "在瑞典试销后，宜家公布首批 17 个市场将在 12 月和 1 月陆续上市；法国部分门店本周已可购买。产品用于水暖散热器，采用 Matter over Thread，App 控制需 Thread 边界路由器。宜家已确认存在软件问题，尚未发布修复。",
+          "sources": [
+            {
+              "label": "宜家上市公告",
+              "url": "https://www.ikea.com/global/en/newsroom/retail/liljebagge-thermostat-smart-affordable-heating-at-home-261210/"
+            },
+            {
+              "label": "法国门店可售记录",
+              "url": "https://touteslesbox.fr/ikea-liljebagge-thermostat-radiateur-connecte-19-99-euros/"
+            },
+            {
+              "label": "宜家软件问题说明",
+              "url": "https://www.reddit.com/r/tradfri/comments/1yibujq/liljebagge_radiator_thermostat_software_issue/"
+            }
+          ],
+          "subitems": []
+        }
+      ]
+    },
+    {
+      "id": "ai-open-source",
+      "title": "AI 开源热点项目",
+      "items": [
+        {
+          "title": "Game-Anything（MIT）",
+          "summary": "12/06 首次公开学习游戏生成工具、Agent 接口和 16 个示例游戏，可将学习内容做成可玩的浏览器游戏。GitNova 在 12/07–12/12（UTC）共记录 5,449 次星标，非净增。",
+          "sources": [
+            {
+              "label": "项目主页",
+              "url": "https://github.com/HKUDS/Game-Anything"
+            },
+            {
+              "label": "GitHub 星标历史（GitNova）",
+              "url": "https://gitnova.dev/en/r/HKUDS/Game-Anything"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "Nanolize（Apache-2.0）",
+          "summary": "12/07 已公开代码和论文。用编码 Agent 重写精简仓库，并用事先冻结的行为测试验证保留的功能。GitNova 在 12/07–12/12（UTC）共记录 941 次星标，非净增。",
+          "sources": [
+            {
+              "label": "项目主页",
+              "url": "https://github.com/NVlabs/nanolize"
+            },
+            {
+              "label": "作者论文",
+              "url": "https://arxiv.org/abs/2612.10354"
+            },
+            {
+              "label": "GitHub 星标历史（GitNova）",
+              "url": "https://gitnova.dev/en/r/NVlabs/nanolize"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "Atlas（MIT）",
+          "summary": "12/09 已有公开版本。把代码分组、文件依赖与 Git 变更做成可交互地图，支持 Claude Code 和 Pi；C/C++ 依赖边来自头文件引用。GitNova 在 12/10–12/12（UTC）共记录 706 次星标，非净增。",
+          "sources": [
+            {
+              "label": "项目主页",
+              "url": "https://github.com/papapitufo/atlas"
+            },
+            {
+              "label": "早期公开版本",
+              "url": "https://github.com/papapitufo/atlas/releases/tag/v0.2.0"
+            },
+            {
+              "label": "Pi 与 C/C++ 支持",
+              "url": "https://github.com/papapitufo/atlas/releases/tag/v0.4.0"
+            },
+            {
+              "label": "GitHub 星标历史（GitNova）",
+              "url": "https://gitnova.dev/en/r/papapitufo/atlas"
+            }
+          ],
+          "subitems": []
+        }
+      ]
+    }
+  ]
+}
