@@ -1,0 +1,406 @@
+{
+  "schema_version": 1,
+  "issue_id": "2026-12-21",
+  "title": "AI 前沿与智能硬件周报｜2026-12-14 至 2026-12-20",
+  "timezone": "Asia/Shanghai",
+  "period_start": "2026-12-14",
+  "period_end": "2026-12-20",
+  "sections": [
+    {
+      "id": "ai-frontier",
+      "title": "AI 前沿",
+      "items": [
+        {
+          "title": "模型发布动态",
+          "summary": "",
+          "sources": [],
+          "subitems": [
+            {
+              "title": "12/14 · DeepSeek 更新 V4.1 Flash 1214",
+              "summary": "网页、App 与 API 同步上线，API 调用方式不变；官方称并行工具调用减少了长任务耗时，权重以 MIT 许可发布。",
+              "sources": [
+                {
+                  "label": "DeepSeek 公告",
+                  "url": "https://api-docs.deepseek.com/news/news261214/"
+                },
+                {
+                  "label": "官方模型卡",
+                  "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+                }
+              ]
+            },
+            {
+              "title": "12/17 · Mistral 5 Flash 与 Nano 公测",
+              "summary": "两款混合专家模型进入公开测试，分别面向较复杂的推理和高频、延迟敏感的任务；同步开放权重，许可和使用条款见各模型卡。",
+              "sources": [
+                {
+                  "label": "Mistral 公告",
+                  "url": "https://mistral.ai/news/mistral-5/"
+                },
+                {
+                  "label": "公开测试说明",
+                  "url": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview"
+                }
+              ]
+            },
+            {
+              "title": "12/18 · Google 推出 Gemini Helium",
+              "summary": "Helium 接替 Gemini 4 Hydrogen，面向高频请求、编码及多步工作流，发布时已可通过 Gemini API 和 AI Studio 使用。",
+              "sources": [
+                {
+                  "label": "Google 公告",
+                  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+                }
+              ]
+            },
+            {
+              "title": "12/18 · OpenAI 推出 GPT-Live-1.2",
+              "summary": "支持在语音对话中接收实时视频；API 同步开放，ChatGPT 移动端向符合条件的付费用户提供实时视频和屏幕共享。",
+              "sources": [
+                {
+                  "label": "OpenAI 发布公告",
+                  "url": "https://openai.com/zh-Hans-CN/index/introducing-gpt-live-1-2/"
+                }
+              ]
+            },
+            {
+              "title": "12/18 · Meta 公开 Muse Glimmer 1.5",
+              "summary": "Meta 发布 30B 模型的全精度及量化权重，模型卡标注 Apache-2.0，并公开 muse-inference 推理运行时。",
+              "sources": [
+                {
+                  "label": "Meta 公告",
+                  "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+                },
+                {
+                  "label": "官方模型卡",
+                  "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "12/15 · Apple 智能进入中国大陆",
+          "summary": "符合条件的 iPhone、iPad 和 Mac 开始提供实时翻译、照片清理和写作工具。千问用于部分 Siri、视觉智能和写作工具请求；本次不含新版 Siri AI。",
+          "sources": [
+            {
+              "label": "Apple 中国公告",
+              "url": "https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "12/17 · Databricks Decisions API 正式可用",
+          "summary": "面向分类、评分和请求路由，新增多模态输入，提供交互式 REST API 与批量 SQL 调用。",
+          "sources": [
+            {
+              "label": "Databricks 公告",
+              "url": "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms"
+            }
+          ],
+          "subitems": []
+        }
+      ]
+    },
+    {
+      "id": "smart-hardware",
+      "title": "智能硬件",
+      "items": [
+        {
+          "title": "12/17 · 大疆发布 Osmo Mobile 9",
+          "summary": "手机云台在中国大陆发布并同日开售，标准套装 699 元。智能跟随升级至 9.0，新增多人跟拍与舞台动态追踪。",
+          "sources": [
+            {
+              "label": "发布报道",
+              "url": "https://www.antutu.com/doc/138870"
+            },
+            {
+              "label": "当日开售报道",
+              "url": "https://news.mydrivers.com/1/1174/1174227.htm"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "REDMI 手机、平板与投影新品",
+          "summary": "",
+          "sources": [],
+          "subitems": [
+            {
+              "title": "12/16 · REDMI Note 18 系列开放预约",
+              "summary": "中国大陆渠道开放 Note 18、Pro 和 Pro Max 预约；官方预告 12 月 22 日发布，预约不等于开售。",
+              "sources": [
+                {
+                  "label": "REDMI 品牌公告",
+                  "url": "https://www.sina.cn/news/detail/5376751018706720.html"
+                },
+                {
+                  "label": "预约报道",
+                  "url": "https://www.ithome.com/1/042/746.htm"
+                }
+              ]
+            },
+            {
+              "title": "12/18 · REDMI Pad 3 发布并开售",
+              "summary": "本周开放预约后在中国大陆首售，6GB+128GB 定价 1,799 元，配 11 英寸 2.5K 屏和 10,000mAh 电池。",
+              "sources": [
+                {
+                  "label": "小米商城",
+                  "url": "https://www.mi.com/shop/buy/detail?product_id=26061"
+                },
+                {
+                  "label": "REDMI 品牌公告",
+                  "url": "https://weibo.com/2/detail/5376358429229897"
+                }
+              ]
+            },
+            {
+              "title": "12/19 · REDMI 投影仪 5 Pro 广色域版开放预约",
+              "summary": "与 8 月上市的标准版不同，广色域版使用 2LCD 方案，报道首发价 2,599 元起。计划 12 月 22 日开售。",
+              "sources": [
+                {
+                  "label": "预约与参数报道",
+                  "url": "https://www.ithome.com/1/044/498.htm"
+                },
+                {
+                  "label": "标准版上市报道",
+                  "url": "https://www.ithome.com/0/988/020.htm"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "耳机新品及区域上市",
+          "summary": "",
+          "sources": [],
+          "subitems": [
+            {
+              "title": "12/14–15 · 安克 Sleep Earbuds 4 在中日开售",
+              "summary": "此前已在 IFA 亮相，本周分别在中国大陆和日本首次开售。基础款用充电盒检测鼾声，由耳机调整掩蔽音。",
+              "sources": [
+                {
+                  "label": "中国开售报道",
+                  "url": "https://www.ithome.com/1/041/749.htm"
+                },
+                {
+                  "label": "安克日本公告",
+                  "url": "https://corp.ankerjapan.com/news/655"
+                }
+              ]
+            },
+            {
+              "title": "12/20 · 水月雨发布 PILL 2 系列",
+              "summary": "两款开放式耳夹耳机新增自动佩戴检测；PILL 2、PILL 2 Pro 分别定价 299 元、399 元，计划 12 月 21 日开售。",
+              "sources": [
+                {
+                  "label": "水月雨产品目录",
+                  "url": "https://moondroplab.com/cn/tws"
+                },
+                {
+                  "label": "发布与定价报道",
+                  "url": "https://www.ithome.com/1/044/784.htm"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "12/14 · 豆包宣布下线两款努比亚手机的系统级智能体",
+          "summary": "豆包公告称，北京时间当日 22 时停止 M153 和 NaviX Ultra 的系统级智能体服务，包括图形界面智能体；普通豆包 App 和语音助手不在本次下线范围。",
+          "sources": [
+            {
+              "label": "豆包手机助手公告",
+              "url": "https://o.doubao.com/NaviX-Ultra"
+            },
+            {
+              "label": "公告转载",
+              "url": "https://www.ithome.com/1/041/389.htm"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "12/18 · 地平线发布征程 7P 智驾芯片",
+          "summary": "芯片采用此前已公布的第四代黎曼 BPU，并集成计算机视觉 ISP。厂商计划于 2027 年推向市场，本次不是量产车型上市。",
+          "sources": [
+            {
+              "label": "大会现场报道",
+              "url": "https://finance.eastmoney.com/a/202612183959265589.html"
+            },
+            {
+              "label": "黎曼架构原发布记录",
+              "url": "https://www.ncsti.gov.cn/kjdt/scyq/zgckxc/zgcdt/202512/t20251211_231849.html"
+            }
+          ],
+          "subitems": []
+        }
+      ]
+    },
+    {
+      "id": "smart-home",
+      "title": "智能家居",
+      "items": [
+        {
+          "title": "12/16 · Apple Home Collection 七款 LG 配件进入首批零售",
+          "summary": "有线门铃及插电式室内、室外摄像头在美国、加拿大和英国销售；泛光摄像头、门锁、温控器及温度传感器本批在美国和加拿大销售。摄像头接入 Apple 家庭安全视频，不等同于 Matter 摄像头。",
+          "sources": [
+            {
+              "label": "Apple 零售公告",
+              "url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/"
+            },
+            {
+              "label": "LG 美国公告",
+              "url": "https://www.lg.com/us/newsroom/home-appliance/lg-electronics-announces-us-pricing-and-availability-for-new-smart-home-accessories-designed-in-collaboration-with-apple"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "12/15 · SmartThings 云接入付费切换生效",
+          "summary": "Home Assistant 的 SmartThings 云集成继续使用需付费计划；SmartThings App 与受支持的本地控制不受此次切换影响。三星另行延后了 2024 年 12 月 30 日前签发的长期令牌到期时间，未公布新截止日期，并非推迟云接入切换。",
+          "sources": [
+            {
+              "label": "Nabu Casa 确认",
+              "url": "https://www.nabucasa.com/news/2026-12-15-smartthings-to-home-assistant/"
+            },
+            {
+              "label": "三星令牌公告",
+              "url": "https://community.smartthings.com/t/update-on-long-lived-personal-access-tokens-pats-expiration-delayed-new-features-coming/314618"
+            },
+            {
+              "label": "SmartThings API 政策",
+              "url": "https://blog.smartthings.com/smartthings-updates/smartthings-api-additional-details-for-developers-and-business-partners/"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "12/14 公告 · HomePod mini 2 获得 Siri AI 测试版",
+          "summary": "新版音箱可借助已启用 Siri AI 的兼容 iPhone 提供音乐探索与个人情境功能。音箱支持英语、法语、日语、韩语、葡萄牙语和西班牙语，不含中文，在欧盟不可用。",
+          "sources": [
+            {
+              "label": "Apple 全球公告",
+              "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/"
+            },
+            {
+              "label": "设备固件发布记录",
+              "url": "https://ipsw.me/download/AudioAccessory11,1/24K312/"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "12/14–15 · Homey 上线 Schedules 定时功能",
+          "summary": "手机端可按每周固定时间或日出日落设置设备状态，在时段内持续检查条件，结束后回到预设默认状态。官方说明发布时网页端尚未上线。",
+          "sources": [
+            {
+              "label": "Homey 公告",
+              "url": "https://homey.app/en-nl/news/introducing-homey-schedules/"
+            },
+            {
+              "label": "Homey 功能说明",
+              "url": "https://support.homey.app/hc/en-us/articles/32612868950300-How-Homey-Schedules-works"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "12/15–18 · 米家 513L 法式冰箱新型号上架预约",
+          "summary": "米家巨能装 Pro 法式冰箱 MC-513WFSMPD 在小米有品上架后开放预约，报道首发价 2,899 元，与 2025 年同名型号不同；本期未核实正式开售。",
+          "sources": [
+            {
+              "label": "小米有品",
+              "url": "https://www.xiaomiyoupin.com/detail?gid=186059"
+            },
+            {
+              "label": "上架报道",
+              "url": "https://www.ithome.com/1/042/214.htm"
+            },
+            {
+              "label": "型号与预约报道",
+              "url": "https://www.geekfan.net/jiadian/1219446837.html"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "智能家居项目更新",
+          "summary": "",
+          "sources": [],
+          "subitems": [
+            {
+              "title": "12/16 · Music Assistant 2.11 正式发布",
+              "summary": "音乐源可由家庭成员独立持有或共享；兼容设备的实体音频输入可作为实时音源，送往受支持的音箱。",
+              "sources": [
+                {
+                  "label": "项目公告",
+                  "url": "https://www.music-assistant.io/blog/2026/12/16/music-assistant-2-11/"
+                },
+                {
+                  "label": "正式发行记录",
+                  "url": "https://github.com/music-assistant/server/releases/tag/2.11.0"
+                }
+              ]
+            },
+            {
+              "title": "12/16 · Open Home Foundation Matter Server 获组件认证",
+              "summary": "CSA 记录显示，Matter Server 组件 1.5.1 在通过以太网连接的 Home Assistant Green 上通过 Matter 1.6.1 认证；不代表下游产品自动获证。",
+              "sources": [
+                {
+                  "label": "CSA 认证记录",
+                  "url": "https://csa-iot.org/csa_product/matter-server/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-open-source",
+      "title": "AI 开源热点项目",
+      "items": [
+        {
+          "title": "Rattle（Apache-2.0）",
+          "summary": "Anthropic 于 12 月 17 日 UTC 首次公开这门面向程序形式化验证的类 Rust 语言，以研究预览形式提供。GitNova 记录 12 月 18–19 日 UTC 共新增 22,292 个星标。",
+          "sources": [
+            {
+              "label": "项目主页",
+              "url": "https://github.com/anthropics/rattle"
+            },
+            {
+              "label": "首次公开提交",
+              "url": "https://github.com/anthropics/rattle/commits"
+            },
+            {
+              "label": "GitNova 星标记录",
+              "url": "https://gitnova.dev/en/r/anthropics/rattle"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "Bob（MIT）",
+          "summary": "面向 AI Agent 的脚本式 3D 建模与光线追踪引擎，可检查几何并导出模型，至迟于 12 月 19 日 UTC 已有公开发行。GitNova 记录 12 月 19 日 UTC 新增 1,672 个星标。",
+          "sources": [
+            {
+              "label": "项目主页",
+              "url": "https://github.com/Bndrwe/bob"
+            },
+            {
+              "label": "早期发行记录",
+              "url": "https://github.com/Bndrwe/bob/releases?page=2"
+            },
+            {
+              "label": "GitNova 星标记录",
+              "url": "https://gitnova.dev/en/r/Bndrwe/bob"
+            }
+          ],
+          "subitems": []
+        }
+      ]
+    }
+  ]
+}
