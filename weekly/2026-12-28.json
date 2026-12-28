@@ -1,0 +1,410 @@
+{
+  "schema_version": 1,
+  "issue_id": "2026-12-28",
+  "title": "AI 前沿与智能硬件周报｜2026-12-21 至 2026-12-27",
+  "timezone": "Asia/Shanghai",
+  "period_start": "2026-12-21",
+  "period_end": "2026-12-27",
+  "sections": [
+    {
+      "id": "ai-frontier",
+      "title": "AI 前沿",
+      "items": [
+        {
+          "title": "模型发布动态",
+          "summary": "",
+          "sources": [],
+          "subitems": [
+            {
+              "title": "12/21 · Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6",
+              "summary": "Opus 侧重提升视觉、空间推理与复杂任务能力；Sonnet 提升高频工作可靠性并成为 Claude 免费版默认模型。两款模型的每 Token 定价均与前代相同。",
+              "sources": [
+                {
+                  "label": "Anthropic 官方发布",
+                  "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+                }
+              ]
+            },
+            {
+              "title": "12/21 · OpenAI 推出 Voyager 与 GPT-Ada",
+              "summary": "Voyager 面向少量企业和科研合作伙伴开放尚在研发的能力，首款模型为 GPT-Ada，涉及芯片设计、科学研究与复杂软件工程等任务；并非面向所有开发者的通用 API 发布。",
+              "sources": [
+                {
+                  "label": "OpenAI 官方公告",
+                  "url": "https://openai.com/index/voyager/"
+                }
+              ]
+            },
+            {
+              "title": "12/21 · OpenAI 推出 GPT-6.2 Cyber",
+              "summary": "面向授权网络安全研究和漏洞修复的新模型，通过 Daybreak Red 向符合条件的选定客户开放，包含 Amazon Bedrock 渠道，不是公开通用模型。",
+              "sources": [
+                {
+                  "label": "OpenAI 官方公告",
+                  "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+                }
+              ]
+            },
+            {
+              "title": "12/21 · Mistral Voxtral 3.1 语音模型公测",
+              "summary": "四款语音模型进入 Mistral API 和 AI Studio 公开预览，覆盖离线/实时转写、说话人区分和实时语音合成，新增粤语转写支持。",
+              "sources": [
+                {
+                  "label": "官方发行说明",
+                  "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family"
+                }
+              ]
+            },
+            {
+              "title": "12/21–25 · 月之暗面推出 Kimi K3.2 Flash",
+              "summary": "支持 100 万 Token 上下文与原生图像、视频输入，陆续进入 Kimi Code、Work、网页和 App。官方发布时通用 API 与开放权重仍为后续计划。",
+              "sources": [
+                {
+                  "label": "Kimi Code 更新",
+                  "url": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html"
+                },
+                {
+                  "label": "模型公告",
+                  "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+                }
+              ]
+            },
+            {
+              "title": "12/24 · 腾讯混元开放 Hy4.1 flash 权重",
+              "summary": "标准与 INT4 量化权重按 Tencent Hy License 发布；总参数约 220B、每 Token 激活约 12B，支持文本和图像输入及 100 万 Token 上下文，API 价格与前代 Hy4 flash 相同。",
+              "sources": [
+                {
+                  "label": "官方模型卡",
+                  "url": "https://huggingface.co/tencent/Hy4.1-flash"
+                },
+                {
+                  "label": "腾讯云发布报道",
+                  "url": "https://developer.cloud.tencent.com/article/2820650?policyId=1004"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "编码 Agent 与协作工具新增能力",
+          "summary": "",
+          "sources": [],
+          "subitems": [
+            {
+              "title": "12/21–22 · Ovis 跨设备用量视图和任务协作",
+              "summary": "新增 All PCs 订阅用量视图，合并联网电脑上同一账号的最新读数；支持在当前电脑的不同工作区之间委派代理任务并跟踪进度。",
+              "sources": [
+                {
+                  "label": "v0.5.18 官方发行说明",
+                  "url": "https://github.com/ovis-sh/ovis/releases/tag/v0.5.18"
+                },
+                {
+                  "label": "v0.5.19 官方发行说明",
+                  "url": "https://github.com/ovis-sh/ovis/releases/tag/v0.5.19"
+                }
+              ]
+            },
+            {
+              "title": "12/23–27 · DeepSeek Harness 多目录与全文搜索",
+              "summary": "预发行版本支持一个工作区配置多个本地目录，新增覆盖会话标题、正文和工具调用内容的全文搜索；截至本周进入 0.4.0 RC 阶段。",
+              "sources": [
+                {
+                  "label": "多目录发行说明",
+                  "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.1"
+                },
+                {
+                  "label": "搜索发行说明",
+                  "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.2"
+                },
+                {
+                  "label": "RC 官方发行说明",
+                  "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "12/21 · Anthropic 公布 AI 自我改进限制试验结果",
+          "summary": "首次完成 14 天内部试验：新模型可用于安全研究但暂不用于提升后续模型能力。按 Anthropic 初步统计，目标类别研究占新模型用量约 0.3%，前代模型首次 14 天约为 12%。",
+          "sources": [
+            {
+              "label": "Anthropic 试验报告",
+              "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+            }
+          ],
+          "subitems": []
+        }
+      ]
+    },
+    {
+      "id": "smart-hardware",
+      "title": "智能硬件",
+      "items": [
+        {
+          "title": "12/22 · REDMI Note 18 系列正式发布",
+          "summary": "中国市场推出 Note 18、Note 18 Pro 及首次推出的 Pro Max，起售价分别为 1499、1799、2099 元；Pro Max 配备 10080mAh 典型容量电池与 67W 有线充电。",
+          "sources": [
+            {
+              "label": "正式发布报道",
+              "url": "https://m.jiemian.com/article/15477111.html"
+            },
+            {
+              "label": "小米官方 Pro Max 参数",
+              "url": "https://www.mi.com/prod/redmi-note-18-pro-max/specs"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "电视与家庭影院新品",
+          "summary": "",
+          "sources": [],
+          "subitems": [
+            {
+              "title": "12/22 · TCL Q10N / Q10N Pro 开放预约",
+              "summary": "SQD-Mini LED 电视系列在中国开放预约，12 月 26 日已有京东商品上架；尚不能据此确认正式发布或实际零售。",
+              "sources": [
+                {
+                  "label": "品牌预约公告",
+                  "url": "https://www.sina.cn/news/detail/5378940936914641.html"
+                },
+                {
+                  "label": "京东上架报道",
+                  "url": "https://www.ithome.com/1/047/961.htm"
+                }
+              ]
+            },
+            {
+              "title": "12/23 · 海信 E8T / E8T Pro 发布并预售",
+              "summary": "中国市场推出 RGB-Mini LED 电视，两系列同步预售，覆盖 75、85、100 英寸机型；国补后起售价分别为 12999、14999 元。",
+              "sources": [
+                {
+                  "label": "发布会报道",
+                  "url": "https://www2.xinhuanet.com/tech/20261224/ae5e4625a035430dbb60ab58d59f9b7d/c.html"
+                }
+              ]
+            },
+            {
+              "title": "12/23 · 海信发布昂扬 U500T 回音壁",
+              "summary": "采用物理 5.1 声道，配独立低音炮及后置环绕音箱，定价 2499 元，中国市场 12 月 26 日开售。",
+              "sources": [
+                {
+                  "label": "发布报道",
+                  "url": "https://www.ithome.com/1/046/559.htm"
+                },
+                {
+                  "label": "开售报道",
+                  "url": "https://www.ithome.com/1/047/964.htm"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "12/21–27 · 荣耀 HONOR Life FlyClip 3 耳机",
+          "summary": "中国京东渠道于 12 月 21 日开启预售，27 日报道已开售；开放式耳夹设计，标称含充电盒续航 43 小时，首发价 349 元。",
+          "sources": [
+            {
+              "label": "预售报道",
+              "url": "https://www.ithome.com/1/044/878.htm"
+            },
+            {
+              "label": "开售报道",
+              "url": "https://www.ithome.com/1/047/997.htm"
+            },
+            {
+              "label": "荣耀官方商城",
+              "url": "https://www.honor.com/cn/shop/product/10086083889500.html"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "智能穿戴新品",
+          "summary": "",
+          "sources": [],
+          "subitems": [
+            {
+              "title": "12/24 · 华为擎云 H9D30 发布",
+              "summary": "面向企业的 HarmonyOS 腕部动态血压记录仪，采用腕带式气囊测量设计，提供企业外观与软件定制；未公布零售价。",
+              "sources": [
+                {
+                  "label": "擎云官方产品页",
+                  "url": "https://qingyun.huawei.com/wearables/qingyun-h9d30/"
+                },
+                {
+                  "label": "发布报道",
+                  "url": "https://www.ithome.com/1/047/013.htm"
+                }
+              ]
+            },
+            {
+              "title": "12/25 · 努比亚 WATCH GT Pro 开放预约",
+              "summary": "中国京东官方旗舰店上架可穿戴新品，页面标价 799 元，预约于 25 日开启；12 月 31 日为计划抢购时间，本周未确认正式开售。",
+              "sources": [
+                {
+                  "label": "预约报道",
+                  "url": "https://m.ithome.com/html/1047537.htm"
+                },
+                {
+                  "label": "交叉来源",
+                  "url": "https://antutu.com/doc/138994"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "12/24 · 瑞萨与 Atom 签署人形机器人芯片合作协议",
+          "summary": "双方签署合作备忘录，研究用于人形机器人推理、运动控制、传感和电源管理的半导体，以及在瑞萨半导体制造现场应用机器人。仍处于合作研发与实机评估规划阶段。",
+          "sources": [
+            {
+              "label": "瑞萨官方公告",
+              "url": "https://www.renesas.com/ja/about/newsroom/atom-renesas-collaboration"
+            }
+          ],
+          "subitems": []
+        }
+      ]
+    },
+    {
+      "id": "smart-home",
+      "title": "智能家居",
+      "items": [
+        {
+          "title": "12/21 · Google Home 自动化编辑器接入 Ask Home",
+          "summary": "Android 与 iOS 的 Help me create 入口支持通过多轮对话创建、细化自动化规则，并扩大兼容设备和行为范围；面向 Google Home Premium 订阅者推出，属于 Gemini for Home Early Access。",
+          "sources": [
+            {
+              "label": "Google 官方更新说明",
+              "url": "https://support.google.com/googlehome/answer/15962877"
+            },
+            {
+              "label": "官方使用指南",
+              "url": "https://support.google.com/googlehome/answer/15684131"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "12/22 · openHAB 新增 Home Assistant 桥接与三星家电本地控制",
+          "summary": "openHAB 5.3 的新绑定可经 HA 原生 WebSocket 导入设备和实体并映射为 Things/Items；重写的 Samsung SmartThings 绑定支持兼容三星家电直接通过局域网控制，不依赖云、Hub 或订阅，旧绑定设备需重新配置。",
+          "sources": [
+            {
+              "label": "openHAB 官方发布",
+              "url": "https://www.openhab.org/blog/2026-12-22-openhab-5-3-release.html"
+            },
+            {
+              "label": "HA Bridge 文档",
+              "url": "https://www.openhab.org/addons/bindings/hassbridge/"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "Matter 与 Thread 接入范围扩展",
+          "summary": "",
+          "sources": [],
+          "subitems": [
+            {
+              "title": "12/23 · Shelly 为八款 Gen4 产品提供 Matter over Thread 公测",
+              "summary": "1、1L、1PM、2L、1 Mini、1PM Mini、Plug US 与 Power Strip Gen4 可使用独立 Thread 测试固件接入；Wi-Fi 与 Thread 不同时启用，需 Thread 边界路由器。",
+              "sources": [
+                {
+                  "label": "官方固件变更记录",
+                  "url": "https://shelly-api-docs.shelly.cloud/gen2/changelog/#unreleased"
+                },
+                {
+                  "label": "官方 Thread 文档",
+                  "url": "https://shelly-api-docs.shelly.cloud/gen2/ComponentsAndServices/Thread/"
+                },
+                {
+                  "label": "12/23 公测报道",
+                  "url": "https://matter-smarthome.de/en/products/shelly-beta-software-brings-thread-to-gen4-devices/"
+                }
+              ]
+            },
+            {
+              "title": "12/22–23 · eWeLink CUBE OS 扩展 Matter Bridge",
+              "summary": "独立系统镜像新增将门锁及兼容电机模式开关桥接至 Matter 平台的能力；厂商暂不建议将桥接门锁用于 Apple Home。本次为 standalone 镜像更新，非 iHost 固件。",
+              "sources": [
+                {
+                  "label": "官方发行页",
+                  "url": "https://github.com/eWeLinkCUBE/CUBE-OS/releases/tag/v2.16.2"
+                },
+                {
+                  "label": "厂商功能说明",
+                  "url": "https://forum.ewelink.cc/t/release-note-standalone-image-update-ewelink-cube-os-v2-16-2/209996"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "本周 · Music Assistant 增强 Sendspin 播放并调整 Alexa 接入",
+          "summary": "2.12 Beta 2 支持在不重启播放组的情况下改变 Sendspin DSP；12 月 25 日开发版列出 Sendspin 5.1/7.1 播放能力，依赖客户端与实际输出支持。2.11.2 稳定版弃用旧 Alexa provider，相关用户需手动迁移到社区目录的 Alexa Devices。",
+          "sources": [
+            {
+              "label": "2.12 Beta 2",
+              "url": "https://github.com/music-assistant/server/releases/tag/2.12.0b2"
+            },
+            {
+              "label": "12/25 开发版",
+              "url": "https://github.com/music-assistant/server/releases/tag/2.12.0.dev2026122503"
+            },
+            {
+              "label": "Alexa 迁移说明",
+              "url": "https://github.com/music-assistant/server/pull/9181"
+            }
+          ],
+          "subitems": []
+        }
+      ]
+    },
+    {
+      "id": "ai-open-source",
+      "title": "AI 开源热点项目",
+      "items": [
+        {
+          "title": "Alma（MIT）",
+          "summary": "12 月 25 日北京时间公开桌面端、iOS、Android、服务端和中继代码，提供 AI Agent 客户端及 Herdr 会话交互。GitDiscover 12 月 25 日与 26 日日期快照从 4569 增至 6076 星，增加 1507 星（快照未提供具体时刻，非整周增量）。",
+          "sources": [
+            {
+              "label": "项目主页",
+              "url": "https://github.com/yetone/alma"
+            },
+            {
+              "label": "维护者开源公告",
+              "url": "https://x.com/yetone/status/2136138336209432857"
+            },
+            {
+              "label": "公开星标快照",
+              "url": "https://gitdiscover.org/repositories/yetone/alma"
+            }
+          ],
+          "subitems": []
+        },
+        {
+          "title": "Opensky（MIT）",
+          "summary": "跨平台语音或文本桌面操作 Agent，可接入 ChatGPT、Gemini Live 或本地 Ollama 与 Whisper。GitHub 公开发行记录最迟可追溯至 12 月 15 日北京时间；GitDiscover 12 月 21 日至 26 日日期快照由 6968 增至 8770 星，增加 1802 星（非整周增量）。",
+          "sources": [
+            {
+              "label": "项目主页",
+              "url": "https://github.com/saadkamal/opensky"
+            },
+            {
+              "label": "早期公开发行",
+              "url": "https://github.com/saadkamal/opensky/releases/tag/v0.3.0"
+            },
+            {
+              "label": "公开星标快照",
+              "url": "https://gitdiscover.org/repositories/saadkamal/opensky"
+            }
+          ],
+          "subitems": []
+        }
+      ]
+    }
+  ]
+}
